@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<head>
+    <title>Types of Traditional Medicine</title>
+    <link rel="stylesheet" href="types.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+
+<nav>
+    <div class="logo">   <img src="images/logo.png"> </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="types.html" class="active">Types</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="about.html">History</a></li>
+    </ul>
+</nav>
+
+<section class="intro-types">
+    <div class="intro-types-overlay"></div>
+    <div class="intro-types-content">
+        <span class="intro-tagline">Healing traditions across civilisations</span>
+        <h1>Types of Traditional Medicine</h1>
+        <div class="intro-decoration">
+            <span class="decoration-line"></span>
+            <img src="images/logo.png">        
+            <span class="decoration-line"></span>
+        </div>
+        <p>
+            Across different cultures, traditional medicine has developed into a range of practices that focus on
+            natural healing, prevention, and restoring balance within the body.
+        </p>
+    </div>
+</section>
+
+
+
+
+
+<section class="type-block reveal">
+    <div class="text">
+        <h2>Herbal Medicine</h2>
+        <p>
+            Herbal medicine is one of the oldest healing systems, using plants, roots, and natural extracts
+            to treat illness and maintain health. These remedies are commonly prepared as teas, oils, or powders
+            and are used to strengthen the body's natural healing processes.
+        </p>
+        <div class="funfact">
+            Do you know: Over 25% of modern medicines are derived from plants first used in traditional remedies!
+        </div>
+    </div>
+
+    <div class="flip-card">
+        <div class="flip-inner">
+            <div class="flip-front">
+                <img src="images/herbs.jpg">
+            </div>
+            <div class="flip-back">
+                <p class="summary">
+                    Used for thousands of years across different cultures.
+                </p>
+                <p class="full-text">
+                   Herbal medicine dates back to ancient civilisations and focuses on using plants as natural remedies to treat illnesses and support overall health. <br>
+                   Many herbs contain strong active compounds, so they need to be used carefully, similar to modern medicines. In fact, a number of pharmaceutical drugs are developed from chemicals originally found in plants. For example, the heart medication digitalis was created based on substances found in the foxglove plant.<br><br>
+                   <span id="link"><a href="https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/herbal-medicine">Learn More About Herbal Medicine</a></span>
+                </p>
+                <button onclick="toggleText(this)">Read More</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<div class="dropdown ">
+    <div class="dropdown-header" onclick="toggleDropdown(this)">
+        <span>Meet Different Types of Herbal Medicine </span>
+    </div>
+
+    <div class="dropdown-content">
+        <p>
+            Herbal medicine has been practiced for thousands of years in many cultures including Chinese,
+            Egyptian, and Indigenous traditions.<br>
+
+            Remedies are commonly prepared as teas, oils, powders, or ointments using natural plants and herbs.<br>
+
+            Below are some common types of herbal medicine used world-widely. <br>
+            Click on the cards to learn more about each herbs.
+        </p>
+        
+            <div class="card-carousel">
+
+    <button class="arrow-btn left-btn" onclick="moveCards(-1)">
+        &#10094;
+    </button>
+
+    <div class="carousel-container">
+
+        <div class="plant-card" id="card1">
+             <a href="https://www.healthline.com/nutrition/ginseng-benefits">
+            <img src="images/ginseng.jpg"></a>
+            <h4>Ginseng</h4>
+        </div>
+
+
+        <div class="plant-card" id="card2">
+            <a href="https://www.medicalnewstoday.com/articles/320031"><img src="images/chamomile.jpg"></a>
+            <h4>Chamomile</h4>
+        </div>
+
+
+        <div class="plant-card" id="card3">
+            <a href="https://www.medicalnewstoday.com/articles/318591">
+            <img src="images/aloevera.jpg">
+        </a>
+            <h4>Aloe Vera</h4>
+        </div>
+
+
+
+        <div class="plant-card" id="card4">
+            <a href="https://www.hopkinsmedicine.org/health/wellness-and-prevention/ginger-benefits">
+            <img src="images/ginger.jpg">
+        </a>
+            <h4>Ginger</h4>
+        </div>
+
+
+        <div class="plant-card" id="card5">
+            <a href="https://www.healthline.com/nutrition/top-10-evidence-based-health-benefits-of-turmeric">
+            <img src="images/turmeric.jpg">
+        </a>
+            <h4>Turmeric</h4>
+        </div>
+
+
+        <div class="plant-card">
+             <a href="https://www.healthline.com/health/what-lavender-can-do-for-you">
+            <img src="images/lavender.jpg">
+        </a>
+            <h4>Lavender</h4>
+        </div>
+
+
+        <div class="plant-card">
+            <a href="https://www.healthline.com/nutrition/peppermint-tea">
+            <img src="images/peppermint.jpg">
+        </a>
+            <h4>Peppermint</h4>
+        </div>
+
+
+        <div class="plant-card">
+            <a href="https://www.healthline.com/nutrition/echinacea">
+            <img src="images/echinacea.jpg">
+        </a>
+            <h4>Echinacea</h4>
+        </div>
+
+
+        <div class="plant-card">
+            <a href="https://www.healthline.com/nutrition/11-proven-health-benefits-of-garlic">
+            <img src="images/garlic.jpg">
+        </a>
+            <h4>Garlic</h4>
+        </div>
+
+
+        <div class="plant-card">
+            <a href="https://www.healthline.com/nutrition/ginkgo-biloba-benefits">
+            <img src="images/ginkgo.jpg">
+            <h4>Ginkgo Biloba</h4>
+        </a>
+        </div>
+    </div>
+
+
+    <button class="arrow-btn right-btn" onclick="moveCards(1)">
+        &#10095;
+    </button>
+
+</div>
+</div>
+</div>
+
+
+
+<section class="type-block reverse reveal">
+
+    <div class="flip-card">
+        <div class="flip-inner">
+            <div class="flip-front">
+                <img src="images/acupuncture.jpg">
+            </div>
+            <div class="flip-back">
+                <p class="summary">
+                    Acupuncture balances energy flow and promotes natural healing.
+                </p>
+                <p class="full-text">
+                    Acupuncture works by stimulating nerves, muscles, and connective tissues, which can boost the body's natural painkillers and improve circulation. 
+                    It is often used to treat headaches, back pain, anxiety, and digestive issues.
+                </p>
+                <button onclick="toggleText(this)">Read More</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="text">
+        <h2>Acupuncture</h2>
+        <p>
+            Acupuncture is a traditional Chinese practice that involves inserting thin needles into specific
+            points on the body. It is believed to regulate energy flow and stimulate healing, and is commonly
+            used today for pain relief and stress management.
+        </p>
+        <div class="funfact">
+            Notice that: Acupuncture is used in hospitals worldwide as a complementary treatment.
+        </div>
+    </div>
+
+</section>
+
+
+
+
+
+
+<div class="dropdown ">
+
+    <div class="dropdown-header" onclick="toggleDropdown(this)">
+        <span>Explore Important Acupuncture Points</span>
+    </div>
+
+    <div class="dropdown-content">
+
+        <section class="acupuncture-map">
+
+            <div class="map-container">
+
+                <img src="images/bodymap.png" class="body-image">
+
+
+                <button class="point active"
+                style="top: 3%; left: 45%;"
+                onclick="showPoint(
+                'Baihui (百会)',
+                'Located at the top of the head. This point is commonly associated with relaxation, stress relief, and mental clarity.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 7%; left: 38%;"
+                onclick="showPoint(
+                'Yintang (印堂)',
+                'Positioned between the eyebrows. It is traditionally linked to calming the mind, reducing anxiety, and improving sleep.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 29%; left: 48.2%;"
+                onclick="showPoint(
+                'Shanzhong (膻中)',
+                'Located near the centre of the chest. This acupoint is believed to support breathing, emotional balance, and circulation.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 34%; left: 48.2%;"
+                onclick="showPoint(
+                'Zhongwan (中脘)',
+                'Found in the stomach region. It is commonly used in traditional medicine to support digestion and relieve stomach discomfort.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 47%; left: 12%;"
+                onclick="showPoint(
+                'Hegu (合谷)',
+                'Located on the hand between the thumb and index finger. It is one of the most famous acupoints and is often associated with pain relief and headaches.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 74%; left: 36.5%;"
+                onclick="showPoint(
+                'Zusanli (足三里)',
+                'One of the most widely used acupoints in Chinese medicine. It is traditionally connected to energy, immunity, and overall wellbeing.',
+                this)">
+                </button>
+
+
+                <button class="point"
+                style="top: 84%; left: 53.5%;"
+                onclick="showPoint(
+                'Taixi (太溪)',
+                'Located near the ankle. This point is associated with kidney health, balance, and restoring internal energy.',
+                this)">
+                </button>
+
+                <button class="point"
+                style="top: 42.6%; left: 76%;"
+                onclick="showPoint(
+                'Neiguan (内关)',
+                'Located on the inner forearm near the wrist. This acupuncture point is commonly linked to stress relief, nausea reduction, and calming the heart.',
+                this)">
+                </button>
+
+
+                <button class="point"                 
+                style="top: 89.4%; left: 36.5%;"                
+                onclick="showPoint(
+                'Yongquan (涌泉)',
+                'Located on the sole of the foot. In traditional Chinese medicine, it is believed to help ground the body, improve energy flow, and reduce anxiety.',
+                this)">
+                </button>
+
+            </div>
+
+            <div class="point-info">
+
+                <h2 id="point-title">Baihui (百会)</h2>
+
+                <p id="point-description">
+                    Located at the top of the head. This acupoint is associated with relaxation, stress relief, and mental clarity.
+                </p>
+
+            </div>
+        </section>
+    </div>
+</div>
+
+
+
+
+
+
+<section class="type-block reveal">
+    <div class="text">
+        <h2>Cupping Therapy</h2>
+        <p>
+            Cupping therapy uses suction cups placed on the skin to improve blood circulation, relieve muscle tension,
+            and support recovery. It has recently gained popularity among athletes and in modern wellness practices.
+        </p>
+        <div class="funfact">
+            Fun fact: Olympic athletes have used cupping therapy for muscle recovery.
+        </div>
+    </div>
+
+    <div class="flip-card">
+        <div class="flip-inner">
+            <div class="flip-front">
+                <img src="images/cupping.jpg">
+            </div>
+            <div class="flip-back">
+                <p class="summary">
+                    Improves circulation and helps relieve muscle tension.
+                </p>
+                <p class="full-text">
+                    Cupping therapy uses suction cups placed on the skin to stimulate blood flow and promote recovery. 
+                    It is commonly used by athletes and in wellness practices to reduce soreness and improve flexibility.
+                </p>
+                <button onclick="toggleText(this)">Read More</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="type-block reverse reveal">
+
+    <div class="flip-card">
+        <div class="flip-inner">
+            <div class="flip-front">
+                <img src="images/medicine.jpg">
+            </div>
+            <div class="flip-back">
+                <p class="summary">
+                    Still widely used across the world today.
+                </p>
+                <p class="full-text">
+                    Traditional medicine plays a major role in global healthcare, especially in rural areas. 
+                    It provides affordable treatment options and preserves important cultural knowledge passed through generations.
+                </p>
+                <button onclick="toggleText(this)">Read More</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="text">
+        <h2>Global Importance</h2>
+        <p>
+            Traditional medicine continues to play an essential role in healthcare systems worldwide,
+            especially in rural communities.
+        </p>
+        <div class="funfact">
+            Statistics: Around 80% of the world’s population uses traditional medicine.
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    <p>© 2026 Traditional Medicine</p>
+</footer>
+
+<script src="types.js"></script>
+
+</body>
+</html>

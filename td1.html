@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traditional Medicine | Wisdom of Healing</title>
+    <link rel="stylesheet" href="td1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo"><img src="images/logo.png"></div>
+    <ul>
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="types.html">Types</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="about.html">History</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tagline">Ancient Wisdom. Modern Understanding.</span>
+        <h1>Traditional Medicine</h1>
+        <p>A living bridge between nature, culture, and healing — <br>practiced for over 60,000 years across civilisations.</p>
+        <button class="primary-btn" onclick="scrollToSection('philosophy')">Explore Ancient Healing →</button>
+    </div>
+</section>
+
+
+<section id="philosophy" class="philosophy reveal">
+    <div class="container">
+        <h2>The Heart of Traditional Medicine</h2>
+        <p class="section-subtitle">More than remedies — a way of understanding life itself</p>
+
+        <div class="philosophy-grid">
+            <div class="philo-card">
+                <div class="philo-icon"><i class="fas fa-scale-balanced"></i></div>
+                <h3>Balance & Harmony</h3>
+                <p>Health is not merely the absence of disease — it is a state of equilibrium between body, mind, spirit, and environment. Traditional systems seek to restore this natural balance.</p>
+            </div>
+            <div class="philo-card">
+                <div class="philo-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Rooted in Nature</h3>
+                <p>Every plant, mineral, and natural element carries healing properties. Traditional medicine honours the earth as the original pharmacy.</p>
+            </div>
+            <div class="philo-card">
+                <div class="philo-icon"><i class="fas fa-brain"></i></div>
+                <h3>Prevention Over Cure</h3>
+                <p>Seasonal eating, daily routines, and mindfulness are central. Staying well is prioritised over treating sickness after it appears.</p>
+            </div>
+            <div class="philo-card">
+                <div class="philo-icon"><i class="fas fa-globe-americas"></i></div>
+                <h3>Cultural Continuity</h3>
+                <p>These practices carry ancestral knowledge — oral traditions, rituals, and texts that preserve the collective wisdom of generations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="global reveal">
+    <div class="global-text">
+        <h2>A Shared Human Heritage</h2>
+        <p>From the mountains of Peru to the villages of India, from African savannas to Chinese monasteries — traditional medicine is a universal language of healing.</p>
+        <p>Despite cultural differences, common threads appear: respect for nature, holistic diagnosis, and the belief that health reflects the relationship between people and their world.</p>
+        <div class="global-stats">
+            <div class="stat">
+                <span class="stat-number">80%</span>
+                <span class="stat-label">of the world uses traditional medicine</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">170+</span>
+                <span class="stat-label">countries recognise traditional practices</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">60,000+</span>
+                <span class="stat-label">years of continuous use</span>
+            </div>
+        </div>
+    </div>
+    <div class="global-image">
+        <img src="images/world-map.jpg">
+    </div>
+</section>
+
+
+<section class="principles reveal">
+    <h2>Core Principles Across Traditions</h2>
+    <div class="principles-container">
+        <div class="principle-item">
+            <h4>Humoral Theory</h4>
+            <p>Health depends on balancing bodily fluids or energies — blood, phlegm, black bile, yellow bile in Greek medicine; Vata, Pitta, Kapha in Ayurveda.</p>
+        </div>
+        <div class="principle-item">
+            <h4>Energy Flow</h4>
+            <p>Qi in Chinese medicine, Prana in Ayurveda, Life Force in many indigenous traditions — healing restores the natural flow of vital energy.</p>
+        </div>
+        <div class="principle-item">
+            <h4>Seasonal Alignment</h4>
+            <p>Diet, lifestyle, and treatments change with seasons. Winter calls for warming foods, summer for cooling herbs — harmony with nature's rhythm.</p>
+        </div>
+        <div class="principle-item">
+            <h4>Community Healing</h4>
+            <p>Healing is often collective — involving family, elders, and ritual. Illness is not just personal but reflects community imbalance.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="insight reveal">
+    <h2> Wisdom Behind Ancient Medicine</h2>
+    <div class="insight-container">
+        <div class="insight-quote">
+            <p id="insightText">“The doctor of the future will give no medicine, but will interest his patients in the care of the human frame, in diet, and in the cause and prevention of disease.”</p>
+            <p class="insight-author">— Thomas Edison</p>
+        </div>
+        <div class="insight-controls">
+            <button class="insight-btn" onclick="prevInsight()">← Previous</button>
+            <button class="insight-btn" onclick="nextInsight()">Next →</button>
+        </div>
+        <div class="insight-dots" id="insightDots"></div>
+    </div>
+</section>
+
+
+<section class="nature-connection reveal">
+    <div class="nature-content">
+        <h2>One Health, One Earth</h2>
+        <p>Traditional medicine recognises what modern science is only beginning to confirm: <br> Human health is inseparable from environmental health. <br>When ecosystems thrive, people thrive.</p>
+        <p>Many traditional healers are also guardians of biodiversity, preserving plant species and ecological knowledge that benefit all of humanity.</p>
+        <button class="secondary-btn" onclick="scrollToSection('philosophy')">Explore Core Ideas →</button>
+    </div>
+    <div class="nature-image">
+        <img src="images/nature-healing.jpg">
+    </div>
+</section>
+
+
+<section class="relevance reveal">
+    <h2>Why It Still Matters Today</h2>
+    <div class="relevance-grid">
+        <div class="relevance-card">
+            <i class="fas fa-hospital-user"></i>
+            <h3>Integrative Healthcare</h3>
+            <p>Hospitals now combine acupuncture, herbal medicine, and mindfulness with conventional treatments.</p>
+        </div>
+        <div class="relevance-card">
+            <i class="fas fa-flask"></i>
+            <h3>Drug Discovery</h3>
+            <p>Aspirin (willow bark), quinine (cinchona tree), and artemisinin (sweet wormwood) — all from traditional knowledge.</p>
+        </div>
+        <div class="relevance-card">
+            <i class="fas fa-recycle"></i>
+            <h3>Sustainable Living</h3>
+            <p>Traditional practices offer models for low-impact, locally sourced, and ecologically responsible healthcare.</p>
+        </div>
+        <div class="relevance-card">
+            <i class="fas fa-heart-pulse"></i>
+            <h3>Holistic Wellness</h3>
+            <p>As stress and chronic illness rise, people seek approaches that treat root causes — not just symptoms.</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 Traditional Medicine | Honouring Ancestral Wisdom</p>
+</footer>
+
+<script src="td1.js"></script>
+</body>
+</html>
